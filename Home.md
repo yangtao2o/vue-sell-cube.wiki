@@ -1,2 +1,2 @@
-# Welcome to the vue-sell-cube wiki!
+## Welcome to the my wiki!
 * [[学习日志]]
